@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Form</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration</h1>
+        <p class="subtitle">Fill in your details below</p>
+
+        <form>
+
+            <label>Student Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter password" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter phone number" required>
+
+            <label>Date of Birth</label>
+            <input type="date" required>
+
+            <label>Gender</label>
+
+            <div class="gender">
+                <label><input type="radio" name="gender" required> Male</label>
+                <label><input type="radio" name="gender"> Female</label>
+                <label><input type="radio" name="gender"> Other</label>
+            </div>
+
+            <label>Department</label>
+
+            <select required>
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>CSBS</option>
+                <option>IT</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>MECH</option>
+                <option>CIVIL</option>
+            </select>
+
+            <label>Address</label>
+            <textarea placeholder="Enter your address" required></textarea>
+
+            <div class="terms">
+                <input type="checkbox" required>
+                <span>I agree to the terms and conditions</span>
+            </div>
+
+            <button type="submit">Register</button>
+
+            <button type="reset" class="clear">Clear Form</button>
+
+        </form>
+
+        <p class="footer">© 2026 Student Registration</p>
+
+    </div>
+
+</body>
+</html>

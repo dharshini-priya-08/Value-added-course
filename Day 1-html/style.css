@@ -1,0 +1,151 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #bae6fd, #e0f2fe);
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+/* Registration Container */
+.container {
+    background-color: white;
+    width: 450px;
+    max-width: 100%;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #0369a1;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* Labels */
+label {
+    display: block;
+    color: #334155;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 7px;
+}
+
+/* Input Fields */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+}
+
+/* Focus Effect */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #0284c7;
+    box-shadow: 0 0 5px #7dd3fc;
+}
+
+/* Gender Section */
+.gender {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.gender label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.gender input {
+    width: auto;
+}
+
+/* Address */
+textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+/* Terms */
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.terms input {
+    width: auto;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 7px;
+    background-color: #0284c7;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0369a1;
+}
+
+/* Clear Button */
+.clear {
+    background-color: #64748b;
+    margin-top: 10px;
+}
+
+.clear:hover {
+    background-color: #475569;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    .gender {
+        gap: 10px;
+    }
+}
