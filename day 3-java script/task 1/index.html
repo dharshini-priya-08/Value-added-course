@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Student Management System</h1>
+      <p>Add, search, view and delete student records.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Add Student</h2>
+      <form id="studentForm">
+        <input id="studentName" type="text" placeholder="Student name" required>
+        <input id="studentRoll" type="text" placeholder="Roll number" required>
+        <input id="studentDept" type="text" placeholder="Department" required>
+        <input id="studentEmail" type="email" placeholder="Email address" required>
+        <button type="submit">Add Student</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="toolbar">
+        <h2>Student Records</h2>
+        <input id="searchInput" type="search" placeholder="Search by name, roll no. or department">
+      </div>
+      <p id="recordCount">0 students</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Name</th><th>Roll No.</th><th>Department</th><th>Email</th><th>Action</th></tr>
+          </thead>
+          <tbody id="studentTable"></tbody>
+        </table>
+      </div>
+      <p id="emptyMessage">No student records yet. Add your first student above.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
